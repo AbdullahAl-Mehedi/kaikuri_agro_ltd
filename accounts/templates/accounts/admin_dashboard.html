@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block title %}Admin Dashboard{% endblock %}
+
+{% block content %}
+
+<div style="padding:70px 60px;">
+    <h1 style="color:#064e3b;">Admin Dashboard</h1>
+    <p>Welcome, {{ user.username }}.</p>
+
+    <p>Here admin will manage:</p>
+
+    <ul>
+        <li>Fish products</li>
+        <li>Customer orders</li>
+        <li>Customers</li>
+        <li>Notifications</li>
+    </ul>
+
+    <a href="/admin/" class="btn">Open Django Admin Panel</a>
+</div>
+
+{% endblock %}

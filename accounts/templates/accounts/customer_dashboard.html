@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block title %}My Account{% endblock %}
+
+{% block content %}
+
+<div style="padding:70px 60px;">
+    <h1 style="color:#064e3b;">My Account</h1>
+    <p>Welcome, {{ user.first_name }}.</p>
+
+    <p>Here customers will see:</p>
+
+    <ul>
+        <li>My orders</li>
+        <li>Order status</li>
+        <li>Notifications</li>
+        <li>Profile details</li>
+    </ul>
+</div>
+
+{% endblock %}

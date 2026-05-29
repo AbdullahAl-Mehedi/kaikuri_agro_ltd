@@ -1,0 +1,131 @@
+{% extends 'base.html' %}
+
+{% block title %}Fresh Fish List{% endblock %}
+
+{% block content %}
+
+<style>
+    .page-header {
+        padding: 60px;
+        background: #ecfdf5;
+    }
+
+    .page-header h1 {
+        font-size: 42px;
+        color: #064e3b;
+    }
+
+    .product-grid {
+        padding: 50px 60px;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 28px;
+    }
+
+    .product-card {
+        background: white;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    }
+
+    .image-box {
+        height: 260px;
+        background: #d1fae5;
+        overflow: hidden;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .image-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: 0.3s;
+    }
+
+    .product-card:hover img {
+        transform: scale(1.08);
+    }
+
+    .add-btn {
+        position: absolute;
+        right: 18px;
+        bottom: 18px;
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        background: white;
+        color: #064e3b;
+        font-size: 26px;
+        text-align: center;
+        line-height: 46px;
+        text-decoration: none;
+        opacity: 0;
+        transition: 0.3s;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .product-card:hover .add-btn {
+        opacity: 1;
+    }
+
+    .product-info {
+        padding: 20px;
+    }
+
+    .product-info h2 {
+        color: #0f766e;
+        margin-bottom: 8px;
+    }
+
+    .price {
+        font-size: 20px;
+        font-weight: bold;
+        color: #064e3b;
+    }
+
+    .status {
+        color: #34524a;
+    }
+</style>
+
+<div class="page-header">
+    <h1>Available Fresh Fish</h1>
+    <p>Choose fresh fish from our Rangpur fish farm.</p>
+</div>
+
+{% if products %}
+    <div class="product-grid">
+        {% for fish in products %}
+            <div class="product-card">
+                <div class="image-box">
+                    <a href="{% url 'fish_detail' fish.id %}">
+                        {% if fish.image_url %}
+                            <img src="{{ fish.image_url }}" alt="{{ fish.name }}">
+                        {% else %}
+                            <h2>{{ fish.name }}</h2>
+                        {% endif %}
+                    </a>
+
+                    <a href="#" class="add-btn">+</a>
+                </div>
+
+                <div class="product-info">
+                    <h2>{{ fish.name }}</h2>
+                    <p class="price">৳ {{ fish.price_per_kg }} / kg</p>
+                    <p class="status">In stock</p>
+                    <a href="{% url 'fish_detail' fish.id %}" class="btn">View Details</a>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+{% else %}
+    <div class="page-header">
+        <p>No fish available right now.</p>
+    </div>
+{% endif %}
+
+{% endblock %}

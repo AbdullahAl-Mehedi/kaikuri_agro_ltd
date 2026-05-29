@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+
+{% block title %}About Our Farm{% endblock %}
+
+{% block content %}
+
+<style>
+    .about-section {
+        padding: 80px 60px;
+        background: #f4fbf7;
+    }
+
+    .about-title {
+        font-size: 52px;
+        color: #064e3b;
+        margin-bottom: 30px;
+    }
+
+    .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        background: white;
+        padding: 45px;
+        border-radius: 18px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+    }
+
+    .about-grid p {
+        font-size: 18px;
+        line-height: 1.8;
+        color: #34524a;
+    }
+</style>
+
+<div class="about-section">
+    <h1 class="about-title">Our Story</h1>
+
+    <div class="about-grid">
+        <div>
+            <p>
+                Rangpur Fresh Fish Farm was created with one simple goal:
+                to supply fresh, local fish directly from our farm to customers.
+            </p>
+
+            <p>
+                We want families, restaurants, and supermarkets to get fresh fish
+                with clear price, easy ordering, and trusted supply.
+            </p>
+        </div>
+
+        <div>
+            <p>
+                Our fishery project is based in Rangpur. Customers can browse
+                available fish, check details, and place order or pre-order online.
+            </p>
+
+            <p>
+                We are starting small, but our goal is to build a reliable digital
+                fish supply system for local markets and direct customers.
+            </p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

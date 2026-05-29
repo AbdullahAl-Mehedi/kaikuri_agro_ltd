@@ -1,0 +1,124 @@
+{% extends 'base.html' %}
+
+{% block title %}Contact Us{% endblock %}
+
+{% block content %}
+
+<style>
+    .contact-section {
+        padding: 80px 60px;
+        background: #f4fbf7;
+    }
+
+    .contact-title {
+        font-size: 52px;
+        color: #064e3b;
+        margin-bottom: 15px;
+    }
+
+    .contact-subtitle {
+        font-size: 20px;
+        color: #34524a;
+        margin-bottom: 45px;
+    }
+
+    .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1.4fr;
+        gap: 50px;
+        background: white;
+        padding: 45px;
+        border-radius: 18px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+    }
+
+    .contact-info h3 {
+        color: #0f766e;
+        margin-bottom: 5px;
+    }
+
+    .contact-info p {
+        margin-bottom: 25px;
+        color: #34524a;
+    }
+
+    .form-group {
+        margin-bottom: 18px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        color: #064e3b;
+    }
+
+    input, textarea {
+        width: 100%;
+        padding: 14px;
+        border: 1px solid #d1d5db;
+        border-radius: 8px;
+        font-size: 16px;
+    }
+
+    textarea {
+        height: 140px;
+    }
+
+    button {
+        background: #0f766e;
+        color: white;
+        border: none;
+        padding: 14px 24px;
+        border-radius: 8px;
+        font-weight: bold;
+        cursor: pointer;
+    }
+</style>
+
+<div class="contact-section">
+    <h1 class="contact-title">Get in Touch</h1>
+    <p class="contact-subtitle">Contact us for fish orders, pre-orders, or supermarket supply.</p>
+
+    <div class="contact-grid">
+        <div class="contact-info">
+            <h3>Address</h3>
+            <p>Rangpur, Bangladesh</p>
+
+            <h3>Phone</h3>
+            <p>Add your phone number later</p>
+
+            <h3>Email</h3>
+            <p>Add admin email later</p>
+
+            <h3>Business Hours</h3>
+            <p>Sat - Thu: 8 AM - 8 PM</p>
+        </div>
+
+        <div>
+            <div class="form-group">
+                <label>Name</label>
+                <input type="text" placeholder="Your full name">
+            </div>
+
+            <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="your@email.com">
+            </div>
+
+            <div class="form-group">
+                <label>Phone</label>
+                <input type="text" placeholder="01XXXXXXXXX">
+            </div>
+
+            <div class="form-group">
+                <label>Message</label>
+                <textarea placeholder="How can we help you?"></textarea>
+            </div>
+
+            <button>Send Message</button>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

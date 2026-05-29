@@ -1,0 +1,121 @@
+{% extends 'base.html' %}
+
+{% block title %}Rangpur Fresh Fish Farm{% endblock %}
+
+{% block content %}
+
+<style>
+    .hero {
+        padding: 80px 60px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+    }
+
+    .hero-text {
+        max-width: 600px;
+    }
+
+    .hero-text h1 {
+        font-size: 52px;
+        color: #064e3b;
+        margin-bottom: 18px;
+    }
+
+    .hero-text p {
+        font-size: 20px;
+        line-height: 1.6;
+        color: #34524a;
+    }
+
+    .buttons {
+        margin-top: 30px;
+    }
+
+    .hero-card {
+        background: white;
+        padding: 35px;
+        border-radius: 18px;
+        width: 340px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+    }
+
+    .hero-card h2 {
+        color: #0f766e;
+        margin-top: 0;
+    }
+
+    .fish-item {
+        background: #ecfdf5;
+        padding: 12px;
+        margin-bottom: 10px;
+        border-radius: 8px;
+        font-weight: bold;
+    }
+
+    .section {
+        padding: 60px;
+        background: white;
+    }
+
+    .features {
+        display: flex;
+        gap: 20px;
+        margin-top: 25px;
+    }
+
+    .feature-box {
+        background: #f4fbf7;
+        padding: 25px;
+        border-radius: 14px;
+        width: 33%;
+    }
+</style>
+
+<div class="hero">
+    <div class="hero-text">
+        <h1>Fresh Fish from Our Farm to Your Home</h1>
+
+        <p>
+            We supply fresh local fish from our Rangpur fishery project.
+            Customers can view fish, check price, and place order or pre-order easily.
+        </p>
+
+        <div class="buttons">
+            <a href="/fish/" class="btn">Check Today’s Fish</a>
+            <a href="#" class="btn btn-outline">Pre-order Now</a>
+        </div>
+    </div>
+
+    <div class="hero-card">
+        <h2>Today’s Fresh Supply</h2>
+        <div class="fish-item">Rui Fish</div>
+        <div class="fish-item">Katla Fish</div>
+        <div class="fish-item">Tilapia Fish</div>
+        <div class="fish-item">Pangash Fish</div>
+    </div>
+</div>
+
+<div class="section">
+    <h2>Why Choose Our Farm?</h2>
+
+    <div class="features">
+        <div class="feature-box">
+            <h3>Fresh Farm Fish</h3>
+            <p>Fish supplied directly from our Rangpur fishery project.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Order & Pre-order</h3>
+            <p>Customers can order available fish or pre-order for later delivery.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Phone Confirmation</h3>
+            <p>After order, admin will call customer and confirm details.</p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
